@@ -4,6 +4,12 @@ Validate your startup or SaaS idea with an AI-powered report grounded in live we
 
 [![CI](https://github.com/xK3yx/Validata/actions/workflows/ci.yml/badge.svg)](https://github.com/xK3yx/Validata/actions/workflows/ci.yml) ![AI](https://img.shields.io/badge/AI-Groq-6366f1?style=flat-square) ![Stack](https://img.shields.io/badge/Stack-React%20%2B%20Node.js-10b981?style=flat-square) ![License](https://img.shields.io/badge/License-MIT-f59e0b?style=flat-square)
 
+## Demo
+
+![Validata demo: submitting a startup idea and scrolling through the generated viability report and its cited research sources](docs/demo.gif)
+
+*Recorded live against Groq and Serper. The wait for the analysis is sped up 8x.*
+
 ---
 
 ## Features
